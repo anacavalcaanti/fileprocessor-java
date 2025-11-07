@@ -1,0 +1,8 @@
+C:\Users\ana1c\Downloads\fileprocessor-java\src\main\java\com\exemplo\processadordearquivo\adapters\arquivo\AdaptadorLeitorArquivoLocal.java
+C:\Users\ana1c\Downloads\fileprocessor-java\src\main\java\com\exemplo\processadordearquivo\adapters\memoria\AdaptadorRepositorioMemoria.java
+C:\Users\ana1c\Downloads\fileprocessor-java\src\main\java\com\exemplo\processadordearquivo\core\config\ConfiguracaoAplicacao.java
+C:\Users\ana1c\Downloads\fileprocessor-java\src\main\java\com\exemplo\processadordearquivo\core\dominio\LinhaArquivo.java
+C:\Users\ana1c\Downloads\fileprocessor-java\src\main\java\com\exemplo\processadordearquivo\core\ports\PortaLeitorArquivo.java
+C:\Users\ana1c\Downloads\fileprocessor-java\src\main\java\com\exemplo\processadordearquivo\core\ports\PortaRepositorioLinha.java
+C:\Users\ana1c\Downloads\fileprocessor-java\src\main\java\com\exemplo\processadordearquivo\core\usecase\CasoUsoProcessarArquivo.java
+C:\Users\ana1c\Downloads\fileprocessor-java\src\main\java\com\exemplo\processadordearquivo\Main.java

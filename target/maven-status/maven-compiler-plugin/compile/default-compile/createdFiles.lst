@@ -1,0 +1,8 @@
+com\exemplo\processadordearquivo\core\dominio\LinhaArquivo.class
+com\exemplo\processadordearquivo\core\ports\PortaRepositorioLinha.class
+com\exemplo\processadordearquivo\adapters\arquivo\AdaptadorLeitorArquivoLocal.class
+com\exemplo\processadordearquivo\core\ports\PortaLeitorArquivo.class
+com\exemplo\processadordearquivo\Main.class
+com\exemplo\processadordearquivo\adapters\memoria\AdaptadorRepositorioMemoria.class
+com\exemplo\processadordearquivo\core\config\ConfiguracaoAplicacao.class
+com\exemplo\processadordearquivo\core\usecase\CasoUsoProcessarArquivo.class

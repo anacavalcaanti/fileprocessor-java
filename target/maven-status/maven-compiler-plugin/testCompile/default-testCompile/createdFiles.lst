@@ -1,0 +1,3 @@
+com\exemplo\processadordearquivo\adapters\memoria\AdaptadorRepositorioMemoriaTest.class
+com\exemplo\processadordearquivo\adapters\arquivo\AdaptadorLeitorArquivoLocalTest.class
+com\exemplo\processadordearquivo\core\usecase\CasoUsoProcessarArquivoTest.class
